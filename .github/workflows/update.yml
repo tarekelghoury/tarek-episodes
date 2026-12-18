@@ -1,0 +1,76 @@
+name: Update episodes page
+
+# Checks both YouTube channels every 6 hours, rebuilds data/videos.json and
+# publishes the page to Surge when something changed.
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Publish even if the video list did not change'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-episodes
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install yt-dlp
+        run: python3 -m pip install --quiet --upgrade yt-dlp
+
+      - name: Fetch channel listings
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/yt
+          yt-dlp --flat-playlist --no-warnings -J "https://www.youtube.com/@AslElTrend/videos" > /tmp/yt/trend_videos.json
+          yt-dlp --flat-playlist --no-warnings -J "https://www.youtube.com/@AslElTrend/shorts" > /tmp/yt/trend_shorts.json
+          yt-dlp --flat-playlist --no-warnings -J "https://www.youtube.com/@tarekelghoury-1683/videos" > /tmp/yt/med_videos.json
+          yt-dlp --flat-playlist --no-warnings -J "https://www.youtube.com/@tarekelghoury-1683/shorts" > /tmp/yt/med_shorts.json
+
+      - name: Rebuild the video list
+        run: node scripts/build.mjs /tmp/yt
+
+      - name: Did the list change?
+        id: diff
+        run: |
+          if git diff --quiet -- data/videos.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Assemble the site
+        if: steps.diff.outputs.changed == 'true' || inputs.force
+        run: |
+          set -euo pipefail
+          rm -rf _site
+          mkdir -p _site
+          cp -r index.html manifest.webmanifest sw.js assets data icons _site/
+
+      - name: Publish to Surge
+        if: steps.diff.outputs.changed == 'true' || inputs.force
+        env:
+          SURGE_TOKEN: ${{ secrets.SURGE_TOKEN }}
+        run: npx --yes surge@latest _site tarek-episodes.surge.sh
+
+      - name: Commit the new list
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          set -euo pipefail
+          git config user.name "episodes-updater"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/videos.json
+          git commit -m "chore: refresh video list"
+          git push
