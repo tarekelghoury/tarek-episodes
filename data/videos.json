@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "channels": {
   "trend": {
    "name": "أصل الترند",
@@ -17,6 +17,18 @@
   }
  },
  "videos": [
+  {
+   "id": "5KecmDWmdyM",
+   "title": "كورونا بدأت إمتى؟ حكاية ٣١ ديسمبر ٢٠١٩ | طارق الغورى",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-19",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=5KecmDWmdyM",
+   "thumb": "https://i.ytimg.com/vi/5KecmDWmdyM/oar2.jpg",
+   "fit": "top"
+  },
   {
    "id": "ueOLRjUj7ck",
    "title": "إثيوبيا والدعم السريع: صور الأقمار الصناعية | أصل الترند",
