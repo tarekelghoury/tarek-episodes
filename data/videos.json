@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "channels": {
   "trend": {
    "name": "أصل الترند",
@@ -17,6 +17,30 @@
   }
  },
  "videos": [
+  {
+   "id": "twENCPM8Eso",
+   "title": "كورونا جه منين؟ أول انتقال للفيروس حسب دراسة ساينس | طارق الغورى",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-20",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=twENCPM8Eso",
+   "thumb": "https://i.ytimg.com/vi/twENCPM8Eso/oar2.jpg",
+   "fit": "top"
+  },
+  {
+   "id": "Tp4C3IAmVXQ",
+   "title": "٣ أخطاء مع المسكنات ممكن تأذي معدتك وكليتك وكبدك",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-20",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=Tp4C3IAmVXQ",
+   "thumb": "https://i.ytimg.com/vi/Tp4C3IAmVXQ/oar2.jpg",
+   "fit": "top"
+  },
   {
    "id": "5KecmDWmdyM",
    "title": "كورونا بدأت إمتى؟ حكاية ٣١ ديسمبر ٢٠١٩ | طارق الغورى",
