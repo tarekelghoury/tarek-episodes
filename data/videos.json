@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "channels": {
   "trend": {
    "name": "أصل الترند",
@@ -17,6 +17,42 @@
   }
  },
  "videos": [
+  {
+   "id": "_Hvi8x0W698",
+   "title": "نانازوكسيد مطهر معوي؟ وهل هو مسرطن زي الفلاجيل؟",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-21",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=_Hvi8x0W698",
+   "thumb": "https://i.ytimg.com/vi/_Hvi8x0W698/oar2.jpg",
+   "fit": "top"
+  },
+  {
+   "id": "ne1C0_D9I3E",
+   "title": "ليه الرقم الرسمي لوفيات كورونا في مصر ٢٤٨٣٠ بس؟ | طارق الغورى",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-21",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=ne1C0_D9I3E",
+   "thumb": "https://i.ytimg.com/vi/ne1C0_D9I3E/oar2.jpg",
+   "fit": "top"
+  },
+  {
+   "id": "dtNHyHt9-UA",
+   "title": "٣ أدوية توقيتها مع الأكل بيفرق في شغلها",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-21",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=dtNHyHt9-UA",
+   "thumb": "https://i.ytimg.com/vi/dtNHyHt9-UA/oar2.jpg",
+   "fit": "top"
+  },
   {
    "id": "twENCPM8Eso",
    "title": "كورونا جه منين؟ أول انتقال للفيروس حسب دراسة ساينس | طارق الغورى",
