@@ -55,22 +55,75 @@ function loadTab(channel, tab) {
   }));
 }
 
+const MONTHS = { Jan: '01', Feb: '02', Mar: '03', Apr: '04', May: '05', Jun: '06', Jul: '07', Aug: '08', Sep: '09', Oct: '10', Nov: '11', Dec: '12' };
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36';
+
+// YouTube's channel feed (the only place with exact publish dates) answers
+// HTTP 503 now and then. Retry it, and never fail the run because of it: a
+// missing feed only means new videos cannot be dated, which pageDate() below
+// covers. See "Rebuild the video list" failing on 2026-12-19..22 with
+// "ERROR: RSS UCLmfxgp-8FNNb-ETRJ98-PQ: HTTP 503".
+const RSS_ATTEMPTS = 5;
+
 async function rssDates(channelId) {
   const url = `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`;
-  const res = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0 (episodes-page)' } });
-  if (!res.ok) fail(`RSS ${channelId}: HTTP ${res.status}`);
-  const xml = await res.text();
-  const dates = new Map();
-  const entryRe = /<entry>([\s\S]*?)<\/entry>/g;
-  let m;
-  while ((m = entryRe.exec(xml)) !== null) {
-    const block = m[1];
-    const id = (block.match(/<yt:videoId>([^<]+)<\/yt:videoId>/) || [])[1];
-    const pub = (block.match(/<published>([^<]+)<\/published>/) || [])[1];
-    if (id && pub) dates.set(id, pub.slice(0, 10));
+  let lastError = 'unknown error';
+  for (let attempt = 1; attempt <= RSS_ATTEMPTS; attempt++) {
+    try {
+      const res = await fetch(url, {
+        headers: { 'user-agent': UA, accept: 'application/atom+xml,application/xml,text/xml' },
+      });
+      if (!res.ok) {
+        lastError = `HTTP ${res.status}`;
+      } else {
+        const xml = await res.text();
+        const dates = new Map();
+        const entryRe = /<entry>([\s\S]*?)<\/entry>/g;
+        let m;
+        while ((m = entryRe.exec(xml)) !== null) {
+          const block = m[1];
+          const id = (block.match(/<yt:videoId>([^<]+)<\/yt:videoId>/) || [])[1];
+          const pub = (block.match(/<published>([^<]+)<\/published>/) || [])[1];
+          if (id && pub) dates.set(id, pub.slice(0, 10));
+        }
+        if (dates.size > 0) return dates;
+        lastError = 'no entries in the feed';
+      }
+    } catch (e) {
+      lastError = e.message;
+    }
+    if (attempt < RSS_ATTEMPTS) {
+      const waitMs = 2000 * attempt;
+      console.warn(`WARN: RSS ${channelId}: ${lastError} (attempt ${attempt}/${RSS_ATTEMPTS}), retrying in ${waitMs / 1000}s`);
+      await new Promise((r) => setTimeout(r, waitMs));
+    }
   }
-  if (dates.size === 0) fail(`RSS ${channelId}: no entries`);
-  return dates;
+  console.warn(`WARN: RSS ${channelId}: giving up after ${RSS_ATTEMPTS} attempts (${lastError})`);
+  return new Map();
+}
+
+// Publish date of one video, read from its watch page, for when the feed is
+// down and a new video needs a date.
+async function pageDate(id) {
+  const url = `https://www.youtube.com/watch?v=${id}`;
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      const res = await fetch(url, { headers: { 'user-agent': UA, 'accept-language': 'en-US,en;q=0.9' } });
+      if (res.ok) {
+        const html = await res.text();
+        const iso = html.match(/"uploadDate":"(\d{4}-\d{2}-\d{2})/);
+        if (iso) return iso[1];
+        const m = html.match(/"publishDate":\{"simpleText":"([A-Z][a-z]{2}) (\d{1,2}), (\d{4})"/)
+          || html.match(/"dateText":\{"simpleText":"([A-Z][a-z]{2}) (\d{1,2}), (\d{4})"/);
+        if (m && MONTHS[m[1]]) return `${m[3]}-${MONTHS[m[1]]}-${m[2].padStart(2, '0')}`;
+      }
+    } catch (e) {
+      console.warn(`WARN: watch page for ${id}: ${e.message}`);
+    }
+    if (attempt < 3) await new Promise((r) => setTimeout(r, 2000 * attempt));
+  }
+  console.warn(`WARN: could not read the publish date of ${id} from its watch page`);
+  return null;
 }
 
 function todayCairo() {
@@ -148,8 +201,9 @@ async function main() {
 
   for (const [id, f] of fresh) {
     if (oldById.has(id)) continue;
-    const published = dates.get(id);
-    if (!published) fail(`no publish date for new video ${id} (not in RSS)`);
+    let published = dates.get(id);
+    if (!published) published = await pageDate(id);
+    if (!published) fail(`no publish date for new video ${id} (not in RSS, and its watch page gave none)`);
     const entry = newEntry({
       channel: f.channel,
       type: f.type,
