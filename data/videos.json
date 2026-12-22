@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "channels": {
   "trend": {
    "name": "أصل الترند",
@@ -17,6 +17,18 @@
   }
  },
  "videos": [
+  {
+   "id": "Sf4OHkCgGf0",
+   "title": "هل كوفيد لسه بيقتل؟ اللي منظمة الصحة العالمية قالته في ٥ مايو ٢٠٢٣ | طارق الغورى",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-22",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=Sf4OHkCgGf0",
+   "thumb": "https://i.ytimg.com/vi/Sf4OHkCgGf0/oar2.jpg",
+   "fit": "top"
+  },
   {
    "id": "_Hvi8x0W698",
    "title": "نانازوكسيد مطهر معوي؟ وهل هو مسرطن زي الفلاجيل؟",
