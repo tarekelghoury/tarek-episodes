@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "channels": {
   "trend": {
    "name": "أصل الترند",
@@ -17,6 +17,42 @@
   }
  },
  "videos": [
+  {
+   "id": "YoIcBtSdRTY",
+   "title": "٣ أخطاء مع فيتامين د ممكن تضر كليتك",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-23",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=YoIcBtSdRTY",
+   "thumb": "https://i.ytimg.com/vi/YoIcBtSdRTY/oar2.jpg",
+   "fit": "top"
+  },
+  {
+   "id": "OrOWGDF-L9s",
+   "title": "أخطر حاجة في الوباء مش الفيروس | طارق الغورى",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-23",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=OrOWGDF-L9s",
+   "thumb": "https://i.ytimg.com/vi/OrOWGDF-L9s/oar2.jpg",
+   "fit": "top"
+  },
+  {
+   "id": "EL3GCu4jTjg",
+   "title": "٣ أخطاء مع شراب الكحة ممكن تخلي الكحة تطول",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-23",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=EL3GCu4jTjg",
+   "thumb": "https://i.ytimg.com/vi/EL3GCu4jTjg/oar2.jpg",
+   "fit": "top"
+  },
   {
    "id": "Sf4OHkCgGf0",
    "title": "هل كوفيد لسه بيقتل؟ اللي منظمة الصحة العالمية قالته في ٥ مايو ٢٠٢٣ | طارق الغورى",
