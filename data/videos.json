@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "channels": {
   "trend": {
    "name": "أصل الترند",
@@ -17,6 +17,30 @@
   }
  },
  "videos": [
+  {
+   "id": "HxKMSmojB4I",
+   "title": "٣ أخطاء مع أدوية الضغط ممكن تخلي الضغط مش متظبط | طارق الغورى",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-24",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=HxKMSmojB4I",
+   "thumb": "https://i.ytimg.com/vi/HxKMSmojB4I/oar2.jpg",
+   "fit": "top"
+  },
+  {
+   "id": "0VVHChLErpI",
+   "title": "٣ أخطاء مع أقراص الحديد بتضيّع مفعولها",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-24",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=0VVHChLErpI",
+   "thumb": "https://i.ytimg.com/vi/0VVHChLErpI/oar2.jpg",
+   "fit": "top"
+  },
   {
    "id": "YoIcBtSdRTY",
    "title": "٣ أخطاء مع فيتامين د ممكن تضر كليتك",
