@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "channels": {
   "trend": {
    "name": "أصل الترند",
@@ -17,6 +17,18 @@
   }
  },
  "videos": [
+  {
+   "id": "EN6911nqW1E",
+   "title": "٣ أخطاء مع دوا الغدة الدرقية بتضيّع مفعوله | طارق الغورى",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-25",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=EN6911nqW1E",
+   "thumb": "https://i.ytimg.com/vi/EN6911nqW1E/oar2.jpg",
+   "fit": "top"
+  },
   {
    "id": "HxKMSmojB4I",
    "title": "٣ أخطاء مع أدوية الضغط ممكن تخلي الضغط مش متظبط | طارق الغورى",
