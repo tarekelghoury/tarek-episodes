@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-28",
  "channels": {
   "trend": {
    "name": "أصل الترند",
@@ -17,6 +17,66 @@
   }
  },
  "videos": [
+  {
+   "id": "xkJ1Zr6Buuc",
+   "title": "٣ أخطاء مع بخاخ الصدر بتخلي الدوا ما يوصلش | طارق الغورى",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-28",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=xkJ1Zr6Buuc",
+   "thumb": "https://i.ytimg.com/vi/xkJ1Zr6Buuc/oar2.jpg",
+   "fit": "top"
+  },
+  {
+   "id": "z6K7pO4rNYg",
+   "title": "٣ أخطاء مع المضاد الحيوي ممكن تضرّك أكتر ما تنفعك | طارق الغورى",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-28",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=z6K7pO4rNYg",
+   "thumb": "https://i.ytimg.com/vi/z6K7pO4rNYg/oar2.jpg",
+   "fit": "top"
+  },
+  {
+   "id": "IzBV-i5tprY",
+   "title": "٣ أخطاء مع قطرة الأذن ممكن تضيّع مفعولها | طارق الغورى",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-28",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=IzBV-i5tprY",
+   "thumb": "https://i.ytimg.com/vi/IzBV-i5tprY/oar2.jpg",
+   "fit": "top"
+  },
+  {
+   "id": "OEQEiqIFu3c",
+   "title": "٣ أخطاء مع دوا الكوليسترول ممكن تبوّظ نتيجته | طارق الغورى",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-28",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=OEQEiqIFu3c",
+   "thumb": "https://i.ytimg.com/vi/OEQEiqIFu3c/oar2.jpg",
+   "fit": "top"
+  },
+  {
+   "id": "fvdpNaeI8fU",
+   "title": "٣ أخطاء مع دوا السكر ممكن تنزّل السكر زيادة | طارق الغورى",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-28",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=fvdpNaeI8fU",
+   "thumb": "https://i.ytimg.com/vi/fvdpNaeI8fU/oar2.jpg",
+   "fit": "top"
+  },
   {
    "id": "EN6911nqW1E",
    "title": "٣ أخطاء مع دوا الغدة الدرقية بتضيّع مفعوله | طارق الغورى",
