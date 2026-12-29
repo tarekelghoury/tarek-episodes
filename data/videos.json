@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "channels": {
   "trend": {
    "name": "أصل الترند",
@@ -17,6 +17,18 @@
   }
  },
  "videos": [
+  {
+   "id": "XF6PuV7dJAA",
+   "title": "٣ أخطاء مع دوا الحساسية ممكن تنعّسك وانت سايق | طارق الغورى",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-29",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=XF6PuV7dJAA",
+   "thumb": "https://i.ytimg.com/vi/XF6PuV7dJAA/oar2.jpg",
+   "fit": "top"
+  },
   {
    "id": "xkJ1Zr6Buuc",
    "title": "٣ أخطاء مع بخاخ الصدر بتخلي الدوا ما يوصلش | طارق الغورى",
