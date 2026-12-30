@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "channels": {
   "trend": {
    "name": "أصل الترند",
@@ -17,6 +17,30 @@
   }
  },
  "videos": [
+  {
+   "id": "ll5ecv8ZUcA",
+   "title": "السكر التراكمي بيقول إيه؟ | على السبورة — طارق الغورى",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-30",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=ll5ecv8ZUcA",
+   "thumb": "https://i.ytimg.com/vi/ll5ecv8ZUcA/oar2.jpg",
+   "fit": "top"
+  },
+  {
+   "id": "_Pz3R8I64WE",
+   "title": "٣ أخطاء مع الملينات ممكن تخلي الإمساك يرجع أسوأ | طارق الغورى",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-30",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=_Pz3R8I64WE",
+   "thumb": "https://i.ytimg.com/vi/_Pz3R8I64WE/oar2.jpg",
+   "fit": "top"
+  },
   {
    "id": "XF6PuV7dJAA",
    "title": "٣ أخطاء مع دوا الحساسية ممكن تنعّسك وانت سايق | طارق الغورى",
