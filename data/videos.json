@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "channels": {
   "trend": {
    "name": "أصل الترند",
@@ -17,6 +17,18 @@
   }
  },
  "videos": [
+  {
+   "id": "yPpp4fjOfAU",
+   "title": "٣ أخطاء مع أوميجا ٣ ممكن تضيّع فايدتها",
+   "channel": "med",
+   "channel_name": "طارق الغورى",
+   "type": "short",
+   "published": "2026-12-31",
+   "duration": null,
+   "url": "https://www.youtube.com/watch?v=yPpp4fjOfAU",
+   "thumb": "https://i.ytimg.com/vi/yPpp4fjOfAU/oar2.jpg",
+   "fit": "top"
+  },
   {
    "id": "ll5ecv8ZUcA",
    "title": "السكر التراكمي بيقول إيه؟ | على السبورة — طارق الغورى",
